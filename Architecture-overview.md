@@ -21,10 +21,14 @@ With this information we can dive a little deeper into the contents of the Job P
 graph LR
     subgraph JobProcessor
         direction LR
-        B{DTS} -- Job Delegation --> C[Worker]
-        B -- Job Delegation --> D[Worker]
-        B -- Job Delegation --> E[Worker]
-        C -- usage info, health --> B
+        B{DTS} -- job delegation --> Workers
+        subgraph Workers
+          direction TB
+          C[Worker]
+          D[Worker]
+          E[Worker]
+        end
+        Workers -- usage info, health --> B
     end
 
     A((Job Sources)) -- jobs --> JobProcessor
