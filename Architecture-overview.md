@@ -24,3 +24,5 @@ graph LR
     B{DTS} -- Job Delegation --> D[Worker]
     B{DTS} -- Job Delegation --> E[Worker]
     C -- usage info --> B
+    D -- usage info --> B
+    E -- usage info --> B
