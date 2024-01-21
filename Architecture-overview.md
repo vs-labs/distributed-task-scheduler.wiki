@@ -27,5 +27,5 @@ graph LR
         C -- usage info, health --> B
     end
 
-    A((Job Sources)) -- jobs --> B
+    A((Job Sources)) -- jobs --> JobProcessor
     JobProcessor -- job results --> F[Output Logs]
