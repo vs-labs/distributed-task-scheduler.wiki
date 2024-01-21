@@ -1,5 +1,5 @@
 # Definition of Ready for a task (DoR)
-Definition of Ready is a term that marks a set of agreed upon conditions that an opened issue needs to satisfy for it to be considered ready to enter the Kanban board.
+Definition of Ready is a term that marks a set of agreed upon conditions that an opened issue needs to satisfy for it to be considered ready to enter the Kanban board so the team can start working on it.
 
 Our DoR is as follows:
 * the issue has an appropriate title (and description if necessary)
