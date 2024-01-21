@@ -1,6 +1,5 @@
 ```mermaid
 graph LR
-    A[Square Rect] -- Link text --> B((Circle))
-    A --> C(Round Rect)
-    B --> D{Rhombus}
-    C --> D
+    A{DTS} -- Job Delegation --> B[Worker]
+    A{DTS} -- Job Delegation --> C[Worker]
+    A{DTS} -- Job Delegation --> D[Worker]
