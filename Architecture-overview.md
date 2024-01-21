@@ -28,3 +28,4 @@ graph LR
     end
 
     A((Job Sources)) -- jobs --> B
+    JobProcessor -- job results --> F[Output Logs]
