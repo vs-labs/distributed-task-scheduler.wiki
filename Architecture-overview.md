@@ -18,18 +18,19 @@ The worker node will be the one actually executing the incoming job. We want to 
 With this information we can dive a little deeper into the contents of the Job Processor through the following diagram:
 
 ```mermaid
-graph LR
-    subgraph JobProcessor
-        direction LR
-        B{DTS} -- job delegation --> Workers
-        subgraph Workers
-          direction TB
-          C[Worker]
-          D[Worker]
-          E[Worker]
+flowchart LR
+    graph LR
+        subgraph JobProcessor
+            direction LR
+            subgraph Workers
+              direction TB
+              C[Worker]
+              D[Worker]
+              E[Worker]
+            end
+            B{DTS} -- job delegation --> Workers
+            Workers -- usage info, health --> B
         end
-        Workers -- usage info, health --> B
-    end
-
-    A((Job Sources)) -- jobs --> JobProcessor
-    JobProcessor -- job results --> F[Output Logs]
+    
+        A((Job Sources)) -- jobs --> JobProcessor
+        JobProcessor -- job results --> F[Output Logs]
