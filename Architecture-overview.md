@@ -19,7 +19,8 @@ With this information we can dive a little deeper into the contents of the Job P
 
 ```mermaid
 graph LR
-    A{DTS} -- Job Delegation --> B[Worker]
-    A{DTS} -- Job Delegation --> C[Worker]
-    A{DTS} -- Job Delegation --> D[Worker]
-    E((Job Sources)) -- jobs --> A
+    A((Job Sources)) -- jobs --> B
+    B{DTS} -- Job Delegation --> C[Worker]
+    B{DTS} -- Job Delegation --> D[Worker]
+    B{DTS} -- Job Delegation --> E[Worker]
+    C -- usage info --> B
