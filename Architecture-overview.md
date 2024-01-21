@@ -20,6 +20,7 @@ With this information we can dive a little deeper into the contents of the Job P
 ```mermaid
 graph LR
     subgraph JobProcessor
+        direction LR
         B{DTS} -- Job Delegation --> C[Worker]
         B{DTS} -- Job Delegation --> D[Worker]
         B{DTS} -- Job Delegation --> E[Worker]
