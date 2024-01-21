@@ -27,4 +27,4 @@ graph LR
         C -- usage info, health --> B
     end
 
-    A((Job Sources)) -- jobs --> JobProcessor
+    A((Job Sources)) -- jobs --> B
