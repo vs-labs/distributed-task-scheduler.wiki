@@ -12,5 +12,7 @@ Our DoR is as follows:
 Definition of Done is a term that marks a set of agreed upon conditions that an opened issue needs to satisfy for it to be considered fully done as in "no more work needs to be done or time spent on this issue".
 
 Our DoD is as follows:
-* 
-* 
+* PR for the issue has been created, reviewed and accepted by required reviewers and merged
+* all tests are passing
+* PR is successfully deployed (no errors in the pipeline)
+* QA has approved the functionality
