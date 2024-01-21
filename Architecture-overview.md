@@ -19,18 +19,17 @@ With this information we can dive a little deeper into the contents of the Job P
 
 ```mermaid
 flowchart LR
-    graph LR
-        subgraph JobProcessor
-            direction LR
-            subgraph Workers
-              direction TB
-              C[Worker]
-              D[Worker]
-              E[Worker]
-            end
-            B{DTS} -- job delegation --> Workers
-            Workers -- usage info, health --> B
+    subgraph JobProcessor
+        direction LR
+        subgraph Workers
+          direction TB
+          C[Worker]
+          D[Worker]
+          E[Worker]
         end
-    
-        A((Job Sources)) -- jobs --> JobProcessor
-        JobProcessor -- job results --> F[Output Logs]
+        B{DTS} -- job delegation --> Workers
+        Workers -- usage info, health --> B
+    end
+
+    A((Job Sources)) -- jobs --> JobProcessor
+    JobProcessor -- job results --> F[Output Logs]
