@@ -22,8 +22,8 @@ graph LR
     subgraph JobProcessor
         direction LR
         B{DTS} -- Job Delegation --> C[Worker]
-        B{DTS} -- Job Delegation --> D[Worker]
-        B{DTS} -- Job Delegation --> E[Worker]
+        B -- Job Delegation --> D[Worker]
+        B -- Job Delegation --> E[Worker]
         C -- usage info, health --> B
     end
 
