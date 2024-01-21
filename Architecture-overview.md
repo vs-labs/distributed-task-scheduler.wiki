@@ -6,7 +6,7 @@ On the highest level the system looks like this:
 ```mermaid
 graph LR
     A((Job Source)) -- jobs --> B[Job Processor]
-    B --> C[Output Logs]
+    B -- execution results --> C[Output Logs]
 ```
 
 To make the job processor capable of processing a large amount of jobs, it was decided that it would consist of two types of nodes:
