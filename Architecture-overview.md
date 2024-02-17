@@ -1,4 +1,3 @@
-
 The system in making is a job processor which takes jobs that need to be executed as an input and generates job result logs as its output.
 
 On the highest level the system looks like this:
@@ -34,3 +33,5 @@ flowchart LR
     A((Job Sources)) -- jobs --> JobProcessor
     JobProcessor -- job results --> F[Output Logs]
 ```
+
+The technology used for implementation of DTS and worker nodes is Golang. For communication between DTS and worker nodes gRPC will be used.
